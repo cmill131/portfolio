@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caleb Miller | Portfolio</title>
+  <style>
+    :root {
+      --bg-color: #f8fafc;
+      --card-bg: #ffffff;
+      --text-main: #1e293b;
+      --text-muted: #475569;
+      --accent: #0f766e;
+      --accent-hover: #115e59;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    header {
+      background-color: var(--card-bg);
+      padding: 2.5rem;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-bottom: 2rem;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+    }
+
+    h1 {
+      font-size: 2.25rem;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+      letter-spacing: -0.02em;
+    }
+
+    .bio {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+    }
+
+    section {
+      background-color: var(--card-bg);
+      padding: 2rem 2.5rem;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-bottom: 2rem;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+    }
+
+    h2 {
+      font-size: 1.4rem;
+      color: var(--text-main);
+      margin-bottom: 1.25rem;
+      padding-bottom: 0.5rem;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .project-card {
+      margin-bottom: 1.25rem;
+    }
+
+    .project-card:last-child {
+      margin-bottom: 0;
+    }
+
+    .project-title {
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 0.35rem;
+    }
+
+    .project-list {
+      list-style: none;
+    }
+
+    .project-list li {
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project-list li:first-child {
+      padding-top: 0;
+    }
+
+    .project-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: color 0.15s ease;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+
+    .project-desc {
+      margin-top: 0.35rem;
+      color: var(--text-muted);
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-top: 2rem;
+    }
+
+    @media (max-width: 600px) {
+      header, section {
+        padding: 1.5rem;
+      }
+
+      h1 {
+        font-size: 1.85rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Caleb Miller</h1>
+      <p class="bio">
+        Hello! I am a student exploring the intersection of creative technology, programming, and digital humanities. This portfolio showcases the coding exercises and projects I built from the ground up during the UCR Library Honors Ignition Seminar.
+      </p>
+    </header>
+
+    <main>
+      <section>
+        <h2>Final Project</h2>
+        <div class="project-card">
+          <div class="project-title">Portfolio Website Built from Scratch</div>
+          <p class="project-desc">
+            For my final project, I designed and coded this self-contained personal portfolio webpage entirely from scratch using semantic HTML5 and custom CSS. The goal was to synthesize the web development fundamentals covered throughout the seminar into a clean, responsive, and accessible hub that documents my creative coding journey without relying on external frameworks or JavaScript.
+          </p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Weekly Work</h2>
+        <ul class="project-list">
+          <li>
+            <a href="https://github.com/UCR-Library-Honors-Ignition-Seminar/ucr-library-honors-ignition-seminar-week-6-creative-code-ass-cmill131" target="_blank" rel="noopener noreferrer">
+              Week 6: Creative Code
+            </a>
+            <p class="project-desc">
+              A short interactive game developed using creative coding techniques to explore visual logic and user input.
+            </p>
+          </li>
+          <li>
+            <a href="https://github.com/UCR-Library-Honors-Ignition-Seminar/ucr-library-honors-ignition-seminar-week-5-writing-as-code-cmill131" target="_blank" rel="noopener noreferrer">
+              Week 5: Writing as Code
+            </a>
+            <p class="project-desc">
+              A short project examining structured text and markup by treating written narrative and formatting as programmable code.
+            </p>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Caleb Miller</p>
+    </footer>
+  </div>
+</body>
+</html>
