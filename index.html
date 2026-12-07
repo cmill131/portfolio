@@ -3,16 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Caleb Miller | Portfolio</title>
+  <title>Caleb Miller | Game Dev &amp; Creative Code Portfolio</title>
   <style>
     :root {
-      --bg-color: #f8fafc;
-      --card-bg: #ffffff;
-      --text-main: #1e293b;
-      --text-muted: #475569;
-      --accent: #0f766e;
-      --accent-hover: #115e59;
-      --border: #e2e8f0;
+      /* Dark 1960s Mid-Century Furniture & Decor Palette */
+      --bg-walnut: #1c1613;
+      --card-espresso: #28201b;
+      --border-teak: #42352c;
+      --text-cream: #f2eadf;
+      --text-oatmeal: #c7bba9;
+      --accent-tangerine: #d96b27;
+      --accent-mustard: #e09f3e;
+      --accent-avocado: #7a8b55;
     }
 
     * {
@@ -22,69 +24,127 @@
     }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: var(--bg-color);
-      color: var(--text-main);
-      line-height: 1.6;
-      padding: 2rem 1rem;
+      font-family: "Trebuchet MS", "Gill Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-walnut);
+      color: var(--text-cream);
+      line-height: 1.65;
+      padding: 2.5rem 1.25rem;
     }
 
     .container {
-      max-width: 780px;
+      max-width: 800px;
       margin: 0 auto;
     }
 
+    /* Mid-century color-block accent bar */
+    .retro-stripe {
+      display: flex;
+      height: 10px;
+      border-radius: 8px 8px 0 0;
+      overflow: hidden;
+    }
+
+    .stripe-orange { flex: 2; background-color: var(--accent-tangerine); }
+    .stripe-mustard { flex: 1; background-color: var(--accent-mustard); }
+    .stripe-avocado { flex: 1; background-color: var(--accent-avocado); }
+
     header {
-      background-color: var(--card-bg);
-      padding: 2.5rem;
-      border-radius: 12px;
-      border: 1px solid var(--border);
+      background-color: var(--card-espresso);
+      border: 1px solid var(--border-teak);
+      border-radius: 10px;
       margin-bottom: 2rem;
-      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+    }
+
+    .header-content {
+      padding: 2.25rem 2.5rem;
     }
 
     h1 {
-      font-size: 2.25rem;
-      color: var(--accent);
-      margin-bottom: 0.75rem;
-      letter-spacing: -0.02em;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 2.5rem;
+      color: var(--accent-mustard);
+      letter-spacing: 0.02em;
+      margin-bottom: 0.25rem;
+    }
+
+    .subtitle {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent-avocado);
+      font-weight: bold;
+      margin-bottom: 1.15rem;
     }
 
     .bio {
       font-size: 1.05rem;
-      color: var(--text-muted);
+      color: var(--text-oatmeal);
     }
 
     section {
-      background-color: var(--card-bg);
+      background-color: var(--card-espresso);
       padding: 2rem 2.5rem;
-      border-radius: 12px;
-      border: 1px solid var(--border);
+      border-radius: 10px;
+      border: 1px solid var(--border-teak);
       margin-bottom: 2rem;
-      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
     }
 
     h2 {
-      font-size: 1.4rem;
-      color: var(--text-main);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.5rem;
+      color: var(--accent-tangerine);
       margin-bottom: 1.25rem;
       padding-bottom: 0.5rem;
-      border-bottom: 2px solid var(--border);
+      border-bottom: 2px solid var(--border-teak);
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background-color: var(--accent-mustard);
     }
 
     .project-card {
-      margin-bottom: 1.25rem;
-    }
-
-    .project-card:last-child {
-      margin-bottom: 0;
+      background-color: rgba(28, 22, 19, 0.55);
+      border-left: 4px solid var(--accent-avocado);
+      padding: 1.35rem 1.5rem;
+      border-radius: 0 8px 8px 0;
     }
 
     .project-title {
-      font-size: 1.15rem;
-      font-weight: 600;
-      color: var(--text-main);
-      margin-bottom: 0.35rem;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.3rem;
+      font-weight: bold;
+      color: var(--text-cream);
+      margin-bottom: 0.45rem;
+    }
+
+    .play-link {
+      display: inline-block;
+      margin-top: 0.9rem;
+      padding: 0.45rem 1rem;
+      background-color: var(--accent-tangerine);
+      color: var(--text-cream);
+      border-radius: 6px;
+      font-family: "Trebuchet MS", sans-serif;
+      font-size: 0.95rem;
+      font-weight: bold;
+      letter-spacing: 0.03em;
+      transition: background-color 0.15s ease;
+    }
+
+    .play-link:hover {
+      background-color: var(--accent-mustard);
+      color: var(--bg-walnut);
+      text-decoration: none;
     }
 
     .project-list {
@@ -92,8 +152,8 @@
     }
 
     .project-list li {
-      padding: 1rem 0;
-      border-bottom: 1px solid var(--border);
+      padding: 1.15rem 0;
+      border-bottom: 1px solid var(--border-teak);
     }
 
     .project-list li:first-child {
@@ -106,37 +166,39 @@
     }
 
     a {
-      color: var(--accent);
+      color: var(--accent-mustard);
       text-decoration: none;
-      font-weight: 600;
-      font-size: 1.1rem;
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: bold;
+      font-size: 1.2rem;
       transition: color 0.15s ease;
     }
 
     a:hover {
-      color: var(--accent-hover);
+      color: var(--accent-tangerine);
       text-decoration: underline;
     }
 
     .project-desc {
-      margin-top: 0.35rem;
-      color: var(--text-muted);
+      margin-top: 0.4rem;
+      color: var(--text-oatmeal);
     }
 
     footer {
       text-align: center;
       font-size: 0.9rem;
-      color: var(--text-muted);
-      margin-top: 2rem;
+      color: var(--text-oatmeal);
+      margin-top: 1.5rem;
+      opacity: 0.8;
     }
 
     @media (max-width: 600px) {
-      header, section {
+      .header-content, section {
         padding: 1.5rem;
       }
 
       h1 {
-        font-size: 1.85rem;
+        font-size: 2rem;
       }
     }
   </style>
@@ -144,20 +206,31 @@
 <body>
   <div class="container">
     <header>
-      <h1>Caleb Miller</h1>
-      <p class="bio">
-        Hello! I am a student exploring the intersection of creative technology, programming, and digital humanities. This portfolio showcases the coding exercises and projects I built from the ground up during the UCR Library Honors Ignition Seminar.
-      </p>
+      <div class="retro-stripe">
+        <div class="stripe-orange"></div>
+        <div class="stripe-mustard"></div>
+        <div class="stripe-avocado"></div>
+      </div>
+      <div class="header-content">
+        <h1>Caleb Miller</h1>
+        <div class="subtitle">Game Developer &bull; Creative Coder &bull; Storyteller</div>
+        <p class="bio">
+          Game development is my core passion, and I lead a small game dev team where I direct mechanics, worldbuilding, and interactive design. Outside of building games, you can usually find me skateboarding or running Dungeons &amp; Dragons campaigns. This portfolio brings together my coding projects and experiments from the UCR Library Honors Ignition Seminar.
+        </p>
+      </div>
     </header>
 
     <main>
       <section>
         <h2>Final Project</h2>
         <div class="project-card">
-          <div class="project-title">Portfolio Website Built from Scratch</div>
+          <div class="project-title">Animal Exchange</div>
           <p class="project-desc">
-            For my final project, I designed and coded this self-contained personal portfolio webpage entirely from scratch using semantic HTML5 and custom CSS. The goal was to synthesize the web development fundamentals covered throughout the seminar into a clean, responsive, and accessible hub that documents my creative coding journey without relying on external frameworks or JavaScript.
+            Built from scratch in Scratch, <em>Animal Exchange</em> is a side-scrolling 8-bit fighter game featuring a roster of fun, distinct characters and high replayability.
           </p>
+          <a class="play-link" href="https://scratch.mit.edu/projects/1447137636/" target="_blank" rel="noopener noreferrer">
+            Play Animal Exchange on Scratch &rarr;
+          </a>
         </div>
       </section>
 
@@ -169,7 +242,7 @@
               Week 6: Creative Code
             </a>
             <p class="project-desc">
-              A short interactive game developed using creative coding techniques to explore visual logic and user input.
+              A short coded game built to experiment with interactive player controls, game loops, and visual feedback.
             </p>
           </li>
           <li>
@@ -177,7 +250,7 @@
               Week 5: Writing as Code
             </a>
             <p class="project-desc">
-              A short project examining structured text and markup by treating written narrative and formatting as programmable code.
+              A short project exploring how structured code and markup can shape interactive text and storytelling.
             </p>
           </li>
         </ul>
