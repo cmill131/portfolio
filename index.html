@@ -127,21 +127,45 @@
       margin-bottom: 0.45rem;
     }
 
-    .play-link {
+    .button-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-top: 1rem;
+    }
+
+    .btn-primary,
+    .btn-secondary {
       display: inline-block;
-      margin-top: 0.9rem;
       padding: 0.45rem 1rem;
-      background-color: var(--accent-tangerine);
-      color: var(--text-cream);
       border-radius: 6px;
       font-family: "Trebuchet MS", sans-serif;
       font-size: 0.95rem;
       font-weight: bold;
       letter-spacing: 0.03em;
-      transition: background-color 0.15s ease;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
     }
 
-    .play-link:hover {
+    .btn-primary {
+      background-color: var(--accent-tangerine);
+      color: var(--text-cream);
+      border: 1px solid var(--accent-tangerine);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-mustard);
+      border-color: var(--accent-mustard);
+      color: var(--bg-walnut);
+      text-decoration: none;
+    }
+
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--accent-mustard);
+      border: 1px solid var(--accent-mustard);
+    }
+
+    .btn-secondary:hover {
       background-color: var(--accent-mustard);
       color: var(--bg-walnut);
       text-decoration: none;
@@ -215,7 +239,7 @@
         <h1>Caleb Miller</h1>
         <div class="subtitle">Game Developer &bull; Creative Coder &bull; Storyteller</div>
         <p class="bio">
-          Game development is my core passion, and I lead a small game dev team where I direct mechanics, worldbuilding, and interactive design. Outside of building games, you can usually find me skateboarding or running Dungeons &amp; Dragons campaigns. This portfolio brings together my coding projects and experiments from the UCR Library Honors Ignition Seminar.
+          Game development is my core passion, and I lead a small game dev team where I direct mechanics, worldbuilding, and interactive design. Outside of building games, you can usually find me skateboarding or running Dungeons &amp; Dragons campaigns. This portfolio brings together my coding projects and experiments from the UCR Library Honors Ignition Seminar, along with independent game work.
         </p>
       </div>
     </header>
@@ -228,9 +252,14 @@
           <p class="project-desc">
             Built from scratch in Scratch, <em>Animal Exchange</em> is a side-scrolling 8-bit fighter game featuring a roster of fun, distinct characters and high replayability.
           </p>
-          <a class="play-link" href="https://scratch.mit.edu/projects/1447137636/" target="_blank" rel="noopener noreferrer">
-            Play Animal Exchange on Scratch &rarr;
-          </a>
+          <div class="button-group">
+            <a class="btn-primary" href="https://scratch.mit.edu/projects/1447137636/" target="_blank" rel="noopener noreferrer">
+              Play on Scratch &rarr;
+            </a>
+            <a class="btn-secondary" href="https://github.com/cmill131/HNPG-Final-Animal-Exchange" target="_blank" rel="noopener noreferrer">
+              View GitHub Repo &rarr;
+            </a>
+          </div>
         </div>
       </section>
 
@@ -254,6 +283,21 @@
             </p>
           </li>
         </ul>
+      </section>
+
+      <section>
+        <h2>Independent Game Projects</h2>
+        <div class="project-card">
+          <div class="project-title">De'Wolfe 3D</div>
+          <p class="project-desc">
+            Developed independently in high school, <em>De'Wolfe 3D</em> is a retro <em>Doom</em>-style first-person shooter built in Scratch using pseudo-3D rendering techniques.
+          </p>
+          <div class="button-group">
+            <a class="btn-primary" href="https://scratch.mit.edu/projects/1111473122/" target="_blank" rel="noopener noreferrer">
+              Play De'Wolfe 3D on Scratch &rarr;
+            </a>
+          </div>
+        </div>
       </section>
     </main>
 
